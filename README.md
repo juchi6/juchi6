@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Jennifer 
 
-## Software Engineer | Building at the intersection of software, data, and intelligence.
+Software Engineer | Building at the intersection of software, data, and intelligence.
 
 I'm a Software Engineering student interested in building systems that solve real-world problems.
 
