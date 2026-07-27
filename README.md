@@ -8,6 +8,8 @@ My interests span software engineering, data engineering, machine learning, data
 
 Currently, I'm learning, building, and experimenting through projects that challenge me to turn ideas into useful solutions.
 
+## 🚀 Projects
+
 <!--
 **juchi6/juchi6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
