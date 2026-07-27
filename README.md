@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi 👋, I'm Jennifer 
+
+## Software Engineer | Building at the intersection of software, data, and intelligence.
+
+I'm a Software Engineering student interested in building systems that solve real-world problems.
+
+My interests span software engineering, data engineering, machine learning, data science, and AI. I enjoy exploring how software, data, and intelligent systems come together to create practical solutions.
+
+Currently, I'm learning, building, and experimenting through projects that challenge me to turn ideas into useful solutions.
 
 <!--
 **juchi6/juchi6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
